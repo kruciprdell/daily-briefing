@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Welcome"
+  },
+  {
+   "startTime": 56,
+   "title": "Random topic: The Self-Healing Mechanism of Ancient Roman Concrete"
+  },
+  {
+   "startTime": 166,
+   "title": "Czechia"
+  },
+  {
+   "startTime": 289,
+   "title": "Netherlands"
+  },
+  {
+   "startTime": 450,
+   "title": "Europe"
+  },
+  {
+   "startTime": 579,
+   "title": "World"
+  },
+  {
+   "startTime": 714,
+   "title": "Dutch lesson: Office and work basics"
+  },
+  {
+   "startTime": 811,
+   "title": "Dzogchen: Base, path, fruit"
+  },
+  {
+   "startTime": 957,
+   "title": "Wrap-up"
+  }
+ ]
+}

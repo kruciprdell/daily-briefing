@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Welcome"
+  },
+  {
+   "startTime": 64,
+   "title": "Random topic: The Vasa Warship Disaster of 1628"
+  },
+  {
+   "startTime": 197,
+   "title": "Czechia"
+  },
+  {
+   "startTime": 457,
+   "title": "Netherlands"
+  },
+  {
+   "startTime": 674,
+   "title": "Europe"
+  },
+  {
+   "startTime": 860,
+   "title": "World"
+  },
+  {
+   "startTime": 1066,
+   "title": "Dutch lesson: Phone calls and appointments"
+  },
+  {
+   "startTime": 1183,
+   "title": "Dzogchen: View, meditation, action"
+  },
+  {
+   "startTime": 1335,
+   "title": "Wrap-up"
+  }
+ ]
+}

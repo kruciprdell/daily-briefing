@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Welcome"
+  },
+  {
+   "startTime": 67,
+   "title": "Random topic: The Self-Healing Mechanism of Ancient Roman Concrete"
+  },
+  {
+   "startTime": 202,
+   "title": "Czechia"
+  },
+  {
+   "startTime": 374,
+   "title": "Netherlands"
+  },
+  {
+   "startTime": 604,
+   "title": "Europe"
+  },
+  {
+   "startTime": 790,
+   "title": "World"
+  },
+  {
+   "startTime": 963,
+   "title": "Dutch lesson: Restaurants and food"
+  },
+  {
+   "startTime": 1149,
+   "title": "Dzogchen: Spontaneous presence (lhun grub)"
+  },
+  {
+   "startTime": 1344,
+   "title": "Wrap-up"
+  }
+ ]
+}
