@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Welcome"
+  },
+  {
+   "startTime": 61,
+   "title": "Random topic: The 1999 Mars Climate Orbiter Metric Unit Mishap"
+  },
+  {
+   "startTime": 231,
+   "title": "Czechia"
+  },
+  {
+   "startTime": 443,
+   "title": "Netherlands"
+  },
+  {
+   "startTime": 674,
+   "title": "Europe"
+  },
+  {
+   "startTime": 880,
+   "title": "World"
+  },
+  {
+   "startTime": 1107,
+   "title": "Dutch lesson: Health: pharmacy, huisarts"
+  },
+  {
+   "startTime": 1288,
+   "title": "Dzogchen: Awareness during daily activities"
+  },
+  {
+   "startTime": 1469,
+   "title": "Wrap-up"
+  }
+ ]
+}

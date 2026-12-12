@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Welcome"
+  },
+  {
+   "startTime": 47,
+   "title": "Random topic: The Restoration of the Sistine Chapel Ceiling Frescoes"
+  },
+  {
+   "startTime": 180,
+   "title": "Czechia"
+  },
+  {
+   "startTime": 402,
+   "title": "Netherlands"
+  },
+  {
+   "startTime": 596,
+   "title": "Europe"
+  },
+  {
+   "startTime": 777,
+   "title": "World"
+  },
+  {
+   "startTime": 956,
+   "title": "Dutch lesson: Weather small talk"
+  },
+  {
+   "startTime": 1080,
+   "title": "Dzogchen: Primordial purity (ka dag)"
+  },
+  {
+   "startTime": 1217,
+   "title": "Wrap-up"
+  }
+ ]
+}

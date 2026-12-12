@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Welcome"
+  },
+  {
+   "startTime": 71,
+   "title": "Random topic: The 1923 Sleep Deprivation Marathon Craze"
+  },
+  {
+   "startTime": 228,
+   "title": "Czechia"
+  },
+  {
+   "startTime": 396,
+   "title": "Netherlands"
+  },
+  {
+   "startTime": 583,
+   "title": "Europe"
+  },
+  {
+   "startTime": 720,
+   "title": "World"
+  },
+  {
+   "startTime": 878,
+   "title": "Dutch lesson: Family and friends"
+  },
+  {
+   "startTime": 1036,
+   "title": "Dzogchen: Essence, nature, energy: the three aspects of mind"
+  },
+  {
+   "startTime": 1232,
+   "title": "Wrap-up"
+  }
+ ]
+}
