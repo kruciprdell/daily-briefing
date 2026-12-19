@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Welcome"
+  },
+  {
+   "startTime": 63,
+   "title": "Random topic: The Discovery of the Brain's Glymphatic Cleaning System"
+  },
+  {
+   "startTime": 202,
+   "title": "Czechia"
+  },
+  {
+   "startTime": 371,
+   "title": "Netherlands"
+  },
+  {
+   "startTime": 571,
+   "title": "Europe"
+  },
+  {
+   "startTime": 732,
+   "title": "World"
+  },
+  {
+   "startTime": 925,
+   "title": "Dutch lesson: Cycling and traffic"
+  },
+  {
+   "startTime": 1093,
+   "title": "Dzogchen: Relaxation: resting without effort"
+  },
+  {
+   "startTime": 1265,
+   "title": "Wrap-up"
+  }
+ ]
+}

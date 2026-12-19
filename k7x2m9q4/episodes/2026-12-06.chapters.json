@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Welcome"
+  },
+  {
+   "startTime": 71,
+   "title": "Random topic: The 1998 Rubber Hand Illusion"
+  },
+  {
+   "startTime": 234,
+   "title": "Czechia"
+  },
+  {
+   "startTime": 517,
+   "title": "Netherlands"
+  },
+  {
+   "startTime": 786,
+   "title": "Europe"
+  },
+  {
+   "startTime": 1037,
+   "title": "World"
+  },
+  {
+   "startTime": 1335,
+   "title": "Dutch lesson: Hobbies and weekends"
+  },
+  {
+   "startTime": 1549,
+   "title": "Dzogchen: Dualistic fixation: the subject-object split"
+  },
+  {
+   "startTime": 1766,
+   "title": "Wrap-up"
+  }
+ ]
+}

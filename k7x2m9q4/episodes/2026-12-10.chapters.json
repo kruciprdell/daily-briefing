@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Welcome"
+  },
+  {
+   "startTime": 82,
+   "title": "Random topic: Edward Lorenz's 1961 Discovery of Deterministic Chaos"
+  },
+  {
+   "startTime": 286,
+   "title": "Czechia"
+  },
+  {
+   "startTime": 532,
+   "title": "Netherlands"
+  },
+  {
+   "startTime": 788,
+   "title": "Europe"
+  },
+  {
+   "startTime": 1032,
+   "title": "World"
+  },
+  {
+   "startTime": 1279,
+   "title": "Dutch lesson: Bureaucracy: gemeente, DigiD, belasting"
+  },
+  {
+   "startTime": 1554,
+   "title": "Dzogchen: Cause and effect (karma) practically"
+  },
+  {
+   "startTime": 1836,
+   "title": "Wrap-up"
+  }
+ ]
+}
