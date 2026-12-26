@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Welcome"
+  },
+  {
+   "startTime": 62,
+   "title": "Random topic: Penzias and Wilson's 1964 Discovery of Cosmic Microwave "
+  },
+  {
+   "startTime": 238,
+   "title": "Czechia"
+  },
+  {
+   "startTime": 428,
+   "title": "Netherlands"
+  },
+  {
+   "startTime": 602,
+   "title": "Europe"
+  },
+  {
+   "startTime": 769,
+   "title": "World"
+  },
+  {
+   "startTime": 937,
+   "title": "Dutch lesson: Past tense (perfectum)"
+  },
+  {
+   "startTime": 1167,
+   "title": "Dzogchen: Dzogchen vs gradual-path approaches"
+  },
+  {
+   "startTime": 1458,
+   "title": "Wrap-up"
+  }
+ ]
+}

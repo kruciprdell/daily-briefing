@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Welcome"
+  },
+  {
+   "startTime": 71,
+   "title": "Random topic: Apollo 8 and the Discovery of Earthrise in 1968"
+  },
+  {
+   "startTime": 190,
+   "title": "Czechia"
+  },
+  {
+   "startTime": 365,
+   "title": "Netherlands"
+  },
+  {
+   "startTime": 608,
+   "title": "Europe"
+  },
+  {
+   "startTime": 831,
+   "title": "World"
+  },
+  {
+   "startTime": 1091,
+   "title": "Dutch lesson: Numbers 20-1000, dates, review"
+  },
+  {
+   "startTime": 1285,
+   "title": "Dzogchen: Review: the whole path in one story"
+  },
+  {
+   "startTime": 1511,
+   "title": "Wrap-up"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Welcome"
+  },
+  {
+   "startTime": 70,
+   "title": "Random topic: The 1914 Christmas Truce on the Western Front"
+  },
+  {
+   "startTime": 247,
+   "title": "Czechia"
+  },
+  {
+   "startTime": 453,
+   "title": "Netherlands"
+  },
+  {
+   "startTime": 645,
+   "title": "Europe"
+  },
+  {
+   "startTime": 819,
+   "title": "World"
+  },
+  {
+   "startTime": 1020,
+   "title": "Dutch lesson: Ordering coffee at a cafe"
+  },
+  {
+   "startTime": 1141,
+   "title": "Dzogchen: Thoughts as waves: arising and dissolving on their own"
+  },
+  {
+   "startTime": 1328,
+   "title": "Wrap-up"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Welcome"
+  },
+  {
+   "startTime": 45,
+   "title": "Random topic: The Physics of Quicksand and Why Struggling Sinks You"
+  },
+  {
+   "startTime": 175,
+   "title": "Czechia"
+  },
+  {
+   "startTime": 372,
+   "title": "Netherlands"
+  },
+  {
+   "startTime": 562,
+   "title": "Europe"
+  },
+  {
+   "startTime": 719,
+   "title": "World"
+  },
+  {
+   "startTime": 877,
+   "title": "Dutch lesson: Time, days, months"
+  },
+  {
+   "startTime": 1041,
+   "title": "Dzogchen: Non-grasping: letting experience be as it is"
+  },
+  {
+   "startTime": 1220,
+   "title": "Wrap-up"
+  }
+ ]
+}

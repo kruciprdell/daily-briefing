@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Welcome"
+  },
+  {
+   "startTime": 69,
+   "title": "Random topic: Dr. Seuss Writing Green Eggs and Ham with Fifty Words"
+  },
+  {
+   "startTime": 179,
+   "title": "Czechia"
+  },
+  {
+   "startTime": 408,
+   "title": "Netherlands"
+  },
+  {
+   "startTime": 649,
+   "title": "Europe"
+  },
+  {
+   "startTime": 838,
+   "title": "World"
+  },
+  {
+   "startTime": 1045,
+   "title": "Dutch lesson: Colleague small talk and borrels"
+  },
+  {
+   "startTime": 1226,
+   "title": "Dzogchen: Simplicity: dropping elaboration"
+  },
+  {
+   "startTime": 1409,
+   "title": "Wrap-up"
+  }
+ ]
+}
