@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Welcome"
+  },
+  {
+   "startTime": 66,
+   "title": "Random topic: The Hanoi Rat Massacre of 1902 and Perverse Incentives"
+  },
+  {
+   "startTime": 226,
+   "title": "Czechia"
+  },
+  {
+   "startTime": 497,
+   "title": "Netherlands"
+  },
+  {
+   "startTime": 718,
+   "title": "Europe"
+  },
+  {
+   "startTime": 942,
+   "title": "World"
+  },
+  {
+   "startTime": 1144,
+   "title": "Dutch lesson: Office and work basics"
+  },
+  {
+   "startTime": 1307,
+   "title": "Dzogchen: Base, path, fruit"
+  },
+  {
+   "startTime": 1475,
+   "title": "Wrap-up"
+  }
+ ]
+}

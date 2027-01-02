@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Welcome"
+  },
+  {
+   "startTime": 34,
+   "title": "Random topic"
+  },
+  {
+   "startTime": 124,
+   "title": "Czechia"
+  },
+  {
+   "startTime": 291,
+   "title": "Netherlands"
+  },
+  {
+   "startTime": 395,
+   "title": "Europe"
+  },
+  {
+   "startTime": 532,
+   "title": "World"
+  },
+  {
+   "startTime": 671,
+   "title": "Dutch lesson: Politeness: alstublieft, dank je, sorry"
+  },
+  {
+   "startTime": 805,
+   "title": "Dzogchen: Sky and clouds: mind and thoughts"
+  },
+  {
+   "startTime": 977,
+   "title": "Wrap-up"
+  }
+ ]
+}

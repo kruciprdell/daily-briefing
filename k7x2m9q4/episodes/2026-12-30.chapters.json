@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Welcome"
+  },
+  {
+   "startTime": 83,
+   "title": "Random topic: The 1816 Year Without a Summer and Atmospheric Recovery"
+  },
+  {
+   "startTime": 222,
+   "title": "Czechia"
+  },
+  {
+   "startTime": 430,
+   "title": "Netherlands"
+  },
+  {
+   "startTime": 611,
+   "title": "Europe"
+  },
+  {
+   "startTime": 754,
+   "title": "World"
+  },
+  {
+   "startTime": 927,
+   "title": "Dutch lesson: Weather small talk"
+  },
+  {
+   "startTime": 1132,
+   "title": "Dzogchen: Primordial purity (ka dag)"
+  },
+  {
+   "startTime": 1299,
+   "title": "Wrap-up"
+  }
+ ]
+}

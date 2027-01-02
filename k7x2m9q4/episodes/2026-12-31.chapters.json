@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Welcome"
+  },
+  {
+   "startTime": 80,
+   "title": "Random topic: Christiaan Huygens and the Spontaneous Synchronization o"
+  },
+  {
+   "startTime": 231,
+   "title": "Czechia"
+  },
+  {
+   "startTime": 451,
+   "title": "Netherlands"
+  },
+  {
+   "startTime": 618,
+   "title": "Europe"
+  },
+  {
+   "startTime": 763,
+   "title": "World"
+  },
+  {
+   "startTime": 928,
+   "title": "Dutch lesson: Restaurants and food"
+  },
+  {
+   "startTime": 1143,
+   "title": "Dzogchen: Spontaneous presence (lhun grub)"
+  },
+  {
+   "startTime": 1354,
+   "title": "Wrap-up"
+  }
+ ]
+}

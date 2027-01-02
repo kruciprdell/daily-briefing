@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Welcome"
+  },
+  {
+   "startTime": 79,
+   "title": "Random topic: Roald Amundsen, Robert Falcon Scott, and Polar Realism"
+  },
+  {
+   "startTime": 277,
+   "title": "Czechia"
+  },
+  {
+   "startTime": 524,
+   "title": "Netherlands"
+  },
+  {
+   "startTime": 788,
+   "title": "Europe"
+  },
+  {
+   "startTime": 999,
+   "title": "World"
+  },
+  {
+   "startTime": 1227,
+   "title": "Dutch lesson: Phone calls and appointments"
+  },
+  {
+   "startTime": 1422,
+   "title": "Dzogchen: View, meditation, action"
+  },
+  {
+   "startTime": 1640,
+   "title": "Wrap-up"
+  }
+ ]
+}

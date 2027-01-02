@@ -1,0 +1,41 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "Welcome"
+  },
+  {
+   "startTime": 85,
+   "title": "Random topic: Clever Hans and the Illusion of Animal Arithmetic"
+  },
+  {
+   "startTime": 273,
+   "title": "Czechia"
+  },
+  {
+   "startTime": 534,
+   "title": "Netherlands"
+  },
+  {
+   "startTime": 827,
+   "title": "Europe"
+  },
+  {
+   "startTime": 1086,
+   "title": "World"
+  },
+  {
+   "startTime": 1362,
+   "title": "Dutch lesson: Numbers 0-20 and prices"
+  },
+  {
+   "startTime": 1624,
+   "title": "Dzogchen: Ordinary mind vs rigpa (naked awareness)"
+  },
+  {
+   "startTime": 1871,
+   "title": "Wrap-up"
+  }
+ ]
+}
